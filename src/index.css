@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  /* --- Core Brand Palette (Generates bg-brand-blue, text-brand-blue, etc.) --- */
+  --color-brand-blue: #3B82F6;
+  --color-brand-orange: #F97316;
+  --color-brand-slate: #0F172A;
+  --color-brand-white: #F8FAFC;
+
+  /* --- Semantic UI Mappings --- */
+  
+  /* Backgrounds (Generates bg-bg-main, bg-bg-surface, bg-bg-sidebar) */
+  --color-bg-main: var(--color-brand-white);
+  --color-bg-surface: #FFFFFF;
+  --color-bg-sidebar: var(--color-brand-slate);
+
+  /* Typography (Generates text-text-main, text-text-muted) */
+  --color-text-main: var(--color-brand-slate);
+  --color-text-muted: #64748B;
+
+  /* Interactive Design Elements (Generates bg-primary, border-primary, etc.) */
+  --color-primary: var(--color-brand-blue);
+  --color-primary-hover: #1D4ED8;
+  
+  /* Main CTA Actions */
+  --color-accent-cta: var(--color-brand-orange);
+  --color-accent-hover: #EA580C;
+  
+  /* Handyman/Repair Status Indicators (Generates text-status-pending, etc.) */
+  --color-status-pending: var(--color-brand-orange);
+  --color-status-progress: var(--color-brand-blue);
+  --color-status-success: #10B981; 
+}
+body{
+  font-family: 'Poppins', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.page-reveal {
+  animation: page-reveal 600ms ease-out both;
+}
+
+.navbar-logo {
+  background-color:none;
+width:250px;
+height:80px
+}
+
+.navbar-logo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+@keyframes page-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
