@@ -64,7 +64,7 @@ const AdminSignup = () => {
 
     try {
       const apiUrl = import.meta.env.VITE_API_URL || ''
-      const response = await axios.post(`${apiUrl}/admin/register`, {
+      const response = await axios.post(`${apiUrl}/api/auth/admin/register`, {
         name: name.trim(),
         email: email.trim(),
         phone: phone.trim(),
