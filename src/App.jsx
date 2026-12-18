@@ -12,7 +12,7 @@ const App = () => {
     <Routes>
 
 <Route path='/' element={<Homepage/>} />
-<Route path='/admin/register' element={<AdminSignup/>} />
+<Route path='/secure-console/register' element={<AdminSignup/>} />
 <Route path='*' element={<Notfound/>} />
 
     </Routes>
