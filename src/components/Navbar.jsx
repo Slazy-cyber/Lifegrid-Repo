@@ -12,14 +12,14 @@ const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false)
 
   return (
-    <header className="sticky top-0 z-50 border-b border-primary/15 bg-bg-main/95 backdrop-blur-sm">
-      <div className="mx-auto flex w-full max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
+    <header className="sticky p-1 top-0 z-50 border-b border-primary/15 bg-bg-main/95 backdrop-blur-sm">
+      <div className="mx-auto flex w-full items-center  justify-between ">
         
         <Link to="/#top" className="navbar-logo flex items-center justify-start flex-shrink-0">
           <img
             src={logoImage}
             alt="Life grid construction logo"
-            className="h-8 w-auto sm:h-10 md:h-12 object-contain"
+            className=""
           />
         </Link>
 
